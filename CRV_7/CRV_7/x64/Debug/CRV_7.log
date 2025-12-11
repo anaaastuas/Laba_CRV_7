@@ -1,0 +1,13 @@
+﻿  CRV_7.cpp
+  TCP_Client.cpp
+  TCP_Server.cpp
+C:\Users\Настя\source\repos\CRV_7\CRV_7\TCP_Client.cpp(57,63): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Настя\source\repos\CRV_7\CRV_7\TCP_Client.cpp(45,10): warning C4101: buffer: неиспользованная локальная переменная
+C:\Users\Настя\source\repos\CRV_7\CRV_7\TCP_Server.cpp(70,61): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  UDP_Client.cpp
+C:\Users\Настя\source\repos\CRV_7\CRV_7\UDP_Client.cpp(49,65): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Настя\source\repos\CRV_7\CRV_7\UDP_Client.cpp(37,10): warning C4101: buffer: неиспользованная локальная переменная
+  UDP_Server.cpp
+C:\Users\Настя\source\repos\CRV_7\CRV_7\UDP_Server.cpp(78,63): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  Создание кода...
+  CRV_7.vcxproj -> C:\Users\Настя\source\repos\CRV_7\x64\Debug\CRV_7.exe
